@@ -23,6 +23,7 @@ INCLUDED_PACKAGES=(
 	fd-find
 	fzf
 	grc
+	mise
 	mpv
 	ripgrep
 	starship
