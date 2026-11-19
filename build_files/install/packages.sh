@@ -27,7 +27,6 @@ INCLUDED_PACKAGES=(
 	mpv
 	ripgrep
 	starship
-	tldr
 	tmux
 	trash-cli
 	vim
